@@ -18,7 +18,7 @@ The data used for this analysis is hails from [this SQL Course](https://lukebaro
 - **postgresSQL**: The choosen database management system, ideal for handling job posting data
 - **VsCode**: My go-to code editor
 - **Pandas**: To process the resulting csv
-- **Mathoplotlib**: To visualize the graph 
+- **Mathplotlib**: To visualize the graph 
 - **Git**: for sharing the project
 
 # The Analysis
